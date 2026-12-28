@@ -2,7 +2,7 @@
 title: "Descubra Mochilas de Alta Durabilidade para Quem Mora Sozinho comparativos antes de comprar a sua"
 description: "Descubra Mochilas de Alta Durabilidade para Quem Mora Sozinho comparativos antes de comprar a sua"
 pubDate: "2026-12-28"
-heroImage: "/images/descubra-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-comparativos-antes.jpg"
+heroImage: "https://images.pexels.com/photos/5937272/pexels-photo-5937272.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas"
   - "resistência"

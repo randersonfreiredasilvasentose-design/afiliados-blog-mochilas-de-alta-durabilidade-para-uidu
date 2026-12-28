@@ -2,7 +2,7 @@
 title: "Mochilas de Alta Durabilidade para Quem Mora Sozinho comparativos: qual aguenta a rotina solo?"
 description: "Mochilas de Alta Durabilidade para Quem Mora Sozinho comparativos: qual aguenta a rotina solo?"
 pubDate: "2026-12-28"
-heroImage: "/images/mochilas-de-alta-durabilidade-para-quem-mora-sozinho-comparativos-qual-aguenta-a.jpg"
+heroImage: "https://images.pexels.com/photos/9088788/pexels-photo-9088788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas de alta qualidade"
   - "mochila resistente ao desgaste"

@@ -2,7 +2,7 @@
 title: "Comparativo definitivo de Mochilas de Alta Durabilidade para Quem Mora Sozinho comparativos no mercado atual"
 description: "Comparativo definitivo de Mochilas de Alta Durabilidade para Quem Mora Sozinho comparativos no mercado atual"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-definitivo-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-c.jpg"
+heroImage: "https://images.pexels.com/photos/5477505/pexels-photo-5477505.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas duráveis"
   - "Organização pessoal"

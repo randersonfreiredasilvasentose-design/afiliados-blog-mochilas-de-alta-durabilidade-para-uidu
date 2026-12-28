@@ -2,7 +2,7 @@
 title: "Quanto Custa Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-como-escolher-.jpg"
+heroImage: "https://images.pexels.com/photos/31731234/pexels-photo-31731234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "onde comprar mochilas resistentes"

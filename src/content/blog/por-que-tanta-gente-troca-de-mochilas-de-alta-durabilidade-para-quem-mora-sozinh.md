@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinh.jpg"
+heroImage: "https://images.pexels.com/photos/15174451/pexels-photo-15174451.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "moradores solitários"

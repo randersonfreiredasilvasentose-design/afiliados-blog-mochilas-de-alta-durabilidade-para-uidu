@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher para Quem Tem Pressa"
 description: "Manual Descomplicado de Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-com.jpg"
+heroImage: "https://images.pexels.com/photos/9088788/pexels-photo-9088788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochila durável"
   - "dicas de compra para morar sozinho"

@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Precisa Ter"
 pubDate: "2026-12-28"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-mochilas-de-alta-durabilidade-para-quem-.jpg"
+heroImage: "https://images.pexels.com/photos/17492010/pexels-photo-17492010.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas resistentes"
   - "Dicas de compra"

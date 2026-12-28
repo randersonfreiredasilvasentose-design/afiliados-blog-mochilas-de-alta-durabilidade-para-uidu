@@ -2,7 +2,7 @@
 title: "Como Escolher Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-28"
-heroImage: "/images/como-escolher-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/19102197/pexels-photo-19102197.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas"
   - "alta-durabilidade"

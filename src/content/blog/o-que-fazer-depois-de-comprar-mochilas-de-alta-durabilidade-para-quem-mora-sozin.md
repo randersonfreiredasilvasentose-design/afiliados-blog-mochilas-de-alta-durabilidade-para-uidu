@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher: Primeiros Ajustes"
 pubDate: "2026-12-28"
-heroImage: "/images/o-que-fazer-depois-de-comprar-mochilas-de-alta-durabilidade-para-quem-mora-sozin.jpg"
+heroImage: "https://images.pexels.com/photos/7969108/pexels-photo-7969108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "primeiros ajustes mochila"

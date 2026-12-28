@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 8 Destaques em Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher"
 description: "Ranking Atualizado: Top 8 Destaques em Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/ranking-atualizado-top-8-destaques-em-mochilas-de-alta-durabilidade-para-quem-mo.jpg"
+heroImage: "https://images.pexels.com/photos/9088788/pexels-photo-9088788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis para quem mora sozinho"
   - "melhores opções de mochila"

@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher Comum de um Profissional"
 pubDate: "2026-12-28"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-mochilas-de-alta-durabilidade-para-quem-mo.jpg"
+heroImage: "https://images.pexels.com/photos/13693319/pexels-photo-13693319.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochila"
   - "Durabilidade"

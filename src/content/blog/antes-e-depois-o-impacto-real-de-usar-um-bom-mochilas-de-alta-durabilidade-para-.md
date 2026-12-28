@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher"
 pubDate: "2026-12-28"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-mochilas-de-alta-durabilidade-para-.jpg"
+heroImage: "https://images.pexels.com/photos/28333048/pexels-photo-28333048.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas de alta durabilidade"
   - "escolha de mochila"

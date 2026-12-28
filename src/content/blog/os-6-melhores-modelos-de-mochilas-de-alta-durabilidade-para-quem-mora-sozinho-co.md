@@ -2,7 +2,7 @@
 title: "Os 6 Melhores Modelos de Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher com Ótimo Custo-Benefício"
 description: "Os 6 Melhores Modelos de Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher com Ótimo Custo-Benefício"
 pubDate: "2026-12-28"
-heroImage: "/images/os-6-melhores-modelos-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-co.jpg"
+heroImage: "https://images.pexels.com/photos/16359264/pexels-photo-16359264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas duráveis"
   - "Custo benefício mochila"

@@ -2,7 +2,7 @@
 title: "Alternativas a Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Mochilas de Alta Durabilidade para Quem Mora Sozinho como escolher: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-28"
-heroImage: "/images/alternativas-a-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-como-escolhe.jpg"
+heroImage: "https://images.pexels.com/photos/9630226/pexels-photo-9630226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas económicas"
   - "alternativas de alta durabilidade"

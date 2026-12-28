@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Mochilas de Alta Durabilidade para Quem Mora Sozinho Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Mochilas de Alta Durabilidade para Quem Mora Sozinho Bom e Barato Existe?"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-rapido-de-compra-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-bom-e.jpg"
+heroImage: "https://images.pexels.com/photos/41417514/pexels-photo-41417514.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas duráveis"
   - "compras inteligentes"

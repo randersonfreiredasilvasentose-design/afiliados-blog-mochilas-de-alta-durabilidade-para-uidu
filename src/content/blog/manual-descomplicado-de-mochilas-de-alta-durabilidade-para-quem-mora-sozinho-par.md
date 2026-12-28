@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Mochilas de Alta Durabilidade para Quem Mora Sozinho para Quem Tem Pressa"
 description: "Manual Descomplicado de Mochilas de Alta Durabilidade para Quem Mora Sozinho para Quem Tem Pressa"
 pubDate: "2026-12-28"
-heroImage: "/images/manual-descomplicado-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-par.jpg"
+heroImage: "https://images.pexels.com/photos/21693976/pexels-photo-21693976.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas"
   - "Durabilidade"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Mochilas de Alta Durabilidade para Quem Mora Sozinho: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Mochilas de Alta Durabilidade para Quem Mora Sozinho: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-o-que-ni.jpg"
+heroImage: "https://images.pexels.com/photos/18352960/pexels-photo-18352960.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas-resistentes"
   - "compras-sabias"

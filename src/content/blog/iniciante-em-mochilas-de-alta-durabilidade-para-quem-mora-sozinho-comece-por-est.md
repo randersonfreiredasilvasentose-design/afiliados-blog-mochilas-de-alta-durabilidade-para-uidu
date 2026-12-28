@@ -2,7 +2,7 @@
 title: "Iniciante em Mochilas de Alta Durabilidade para Quem Mora Sozinho? Comece por Este Roteiro Simples"
 description: "Iniciante em Mochilas de Alta Durabilidade para Quem Mora Sozinho? Comece por Este Roteiro Simples"
 pubDate: "2026-12-28"
-heroImage: "/images/iniciante-em-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-comece-por-est.jpg"
+heroImage: "https://images.pexels.com/photos/9088788/pexels-photo-9088788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas resistentes"
   - "Dicas de compra"

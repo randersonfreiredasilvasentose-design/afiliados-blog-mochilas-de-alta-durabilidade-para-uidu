@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Mochilas de Alta Durabilidade para Quem Mora Sozinho Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Mochilas de Alta Durabilidade para Quem Mora Sozinho Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-28"
-heroImage: "/images/veredito-final-qual-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-vale-ma.jpg"
+heroImage: "https://images.pexels.com/photos/4429620/pexels-photo-4429620.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas"
   - "Durabilidade"

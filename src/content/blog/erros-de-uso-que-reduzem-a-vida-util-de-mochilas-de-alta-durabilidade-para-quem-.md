@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Mochilas de Alta Durabilidade para Quem Mora Sozinho"
 description: "Erros de Uso que Reduzem a Vida Útil de Mochilas de Alta Durabilidade para Quem Mora Sozinho"
 pubDate: "2026-12-28"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-mochilas-de-alta-durabilidade-para-quem-.jpg"
+heroImage: "https://images.pexels.com/photos/7009591/pexels-photo-7009591.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas duráveis"
   - "manutenção de equipamentos"

@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Mochilas de Alta Durabilidade para Quem Mora Sozinho: 8 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Mochilas de Alta Durabilidade para Quem Mora Sozinho: 8 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-28"
-heroImage: "/images/cuidado-antes-de-comprar-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-8-.jpg"
+heroImage: "https://images.pexels.com/photos/15869756/pexels-photo-15869756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "comprando uma mochila"

@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Mochilas de Alta Durabilidade para Quem Mora Sozinho Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Mochilas de Alta Durabilidade para Quem Mora Sozinho Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-28"
-heroImage: "/images/como-economizar-na-compra-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinh.jpg"
+heroImage: "https://images.pexels.com/photos/9088788/pexels-photo-9088788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "economizar"
   - "mochila durável"

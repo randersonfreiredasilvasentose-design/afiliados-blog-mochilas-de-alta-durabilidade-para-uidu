@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Mochilas de Alta Durabilidade para Quem Mora Sozinho: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Mochilas de Alta Durabilidade para Quem Mora Sozinho: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-28"
-heroImage: "/images/barato-vs-premium-em-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-onde-r.jpg"
+heroImage: "https://images.pexels.com/photos/5827881/pexels-photo-5827881.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas resistentes"
   - "compras inteligentes"

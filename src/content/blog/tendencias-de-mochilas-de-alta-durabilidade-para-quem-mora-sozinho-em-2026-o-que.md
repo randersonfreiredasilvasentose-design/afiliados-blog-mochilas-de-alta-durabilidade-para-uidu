@@ -2,7 +2,7 @@
 title: "Tendências de Mochilas de Alta Durabilidade para Quem Mora Sozinho em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Mochilas de Alta Durabilidade para Quem Mora Sozinho em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-28"
-heroImage: "/images/tendencias-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-em-2026-o-que.jpg"
+heroImage: "https://images.pexels.com/photos/13693319/pexels-photo-13693319.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tendencias"
   - "mochilas"

@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Mochilas de Alta Durabilidade para Quem Mora Sozinho"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Mochilas de Alta Durabilidade para Quem Mora Sozinho"
 pubDate: "2026-12-28"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-mochilas-de-alta-durabilidade-para-quem-.jpg"
+heroImage: "https://images.pexels.com/photos/4641018/pexels-photo-4641018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochila durável"
   - "dicas de compra"

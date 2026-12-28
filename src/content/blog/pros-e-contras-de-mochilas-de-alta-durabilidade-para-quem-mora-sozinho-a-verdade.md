@@ -2,7 +2,7 @@
 title: "Prós e Contras de Mochilas de Alta Durabilidade para Quem Mora Sozinho: A Verdade Sem Enrolação"
 description: "Prós e Contras de Mochilas de Alta Durabilidade para Quem Mora Sozinho: A Verdade Sem Enrolação"
 pubDate: "2026-12-28"
-heroImage: "/images/pros-e-contras-de-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-a-verdade.jpg"
+heroImage: "https://images.pexels.com/photos/974266/pexels-photo-974266.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "organização de espaço"

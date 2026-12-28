@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 10 Opções de Mochilas de Alta Durabilidade para Quem Mora Sozinho Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 10 Opções de Mochilas de Alta Durabilidade para Quem Mora Sozinho Que Valem Cada Centavo"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-de-custo-beneficio-10-opcoes-de-mochilas-de-alta-durabilidade-para-quem-mor.jpg"
+heroImage: "https://images.pexels.com/photos/15097035/pexels-photo-15097035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "dicas de compra"

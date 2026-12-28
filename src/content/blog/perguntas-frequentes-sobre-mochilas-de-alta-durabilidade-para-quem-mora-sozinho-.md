@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Mochilas de Alta Durabilidade para Quem Mora Sozinho Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Mochilas de Alta Durabilidade para Quem Mora Sozinho Respondidas por Especialistas"
 pubDate: "2026-12-28"
-heroImage: "/images/perguntas-frequentes-sobre-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-.jpg"
+heroImage: "https://images.pexels.com/photos/4907179/pexels-photo-4907179.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "moradores solitários"

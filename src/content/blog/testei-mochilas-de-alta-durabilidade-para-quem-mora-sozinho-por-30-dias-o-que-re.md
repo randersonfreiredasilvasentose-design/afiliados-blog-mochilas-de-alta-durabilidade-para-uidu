@@ -2,7 +2,7 @@
 title: "Testei Mochilas de Alta Durabilidade para Quem Mora Sozinho por 30 Dias: O Que Realmente Importa"
 description: "Testei Mochilas de Alta Durabilidade para Quem Mora Sozinho por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-28"
-heroImage: "/images/testei-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-por-30-dias-o-que-re.jpg"
+heroImage: "https://images.pexels.com/photos/20559353/pexels-photo-20559353.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Mochilas duráveis para morar sozinho"
   - "como escolher a mochila certa"

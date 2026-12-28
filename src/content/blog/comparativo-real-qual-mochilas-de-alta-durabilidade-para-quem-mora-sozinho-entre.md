@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Mochilas de Alta Durabilidade para Quem Mora Sozinho Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Mochilas de Alta Durabilidade para Quem Mora Sozinho Entrega Mais pelo Preço?"
 pubDate: "2026-12-28"
-heroImage: "/images/comparativo-real-qual-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-entre.jpg"
+heroImage: "https://images.pexels.com/photos/7706585/pexels-photo-7706585.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "comprar mochila"

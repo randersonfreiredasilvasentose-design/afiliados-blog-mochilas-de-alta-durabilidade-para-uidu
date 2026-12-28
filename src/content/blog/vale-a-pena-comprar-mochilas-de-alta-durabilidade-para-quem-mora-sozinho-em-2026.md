@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Mochilas de Alta Durabilidade para Quem Mora Sozinho em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Mochilas de Alta Durabilidade para Quem Mora Sozinho em 2026? Análise Sincera"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-a-pena-comprar-mochilas-de-alta-durabilidade-para-quem-mora-sozinho-em-2026.jpg"
+heroImage: "https://images.pexels.com/photos/6814770/pexels-photo-6814770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "mochilas duráveis"
   - "compras conscientes"

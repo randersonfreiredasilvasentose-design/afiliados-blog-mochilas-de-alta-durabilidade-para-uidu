@@ -7,6 +7,7 @@ tags:
   - "Mochilas Duráveis"
   - "Vida Urbana Solitária"
   - "Ergonomia de Bolsas"
+affiliateLink: "https://meli.la/1KKJCH1"
 ---
 
 Erros que você comete ao ignorar Mochilas de Alta Durabilidade para Quem Mora Sozinho comparativos

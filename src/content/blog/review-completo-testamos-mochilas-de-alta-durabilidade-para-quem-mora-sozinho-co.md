@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/36958694/pexels-photo-36958694.jpeg
 tags:
   - "mochilas duráveis"
   - "morando sozinho"
+affiliateLink: "https://meli.la/1KKJCH1"
 ---
 
 Testando Mochilas Duráveis para quem vive sozinho: O que você precisa saber antes de comprar

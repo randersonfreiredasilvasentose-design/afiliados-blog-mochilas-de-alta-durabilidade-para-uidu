@@ -7,6 +7,7 @@ tags:
   - "MochilasDuráveis"
   - "EscolhendoMochila"
   - "ProdutosParaMoradoresSolitarios"
+affiliateLink: "https://meli.la/1KKJCH1"
 ---
 
 Raio-X das Mochilas de Alta Durabilidade para Quem Mora Sozinho: Como Escolher a Melhor Opção

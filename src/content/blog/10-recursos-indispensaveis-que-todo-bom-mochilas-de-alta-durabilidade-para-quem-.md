@@ -7,6 +7,7 @@ tags:
   - "Mochilas resistentes"
   - "Dicas de compra"
   - "Organização pessoal"
+affiliateLink: "https://meli.la/1KKJCH1"
 ---
 
 [Motivada para encontrar o melhor modelo e economizar tempo e dinheiro na sua próxima compra de mochila resistente? Descubra os 10 recursos essenciais que todo bom item desse tipo deve ter.]

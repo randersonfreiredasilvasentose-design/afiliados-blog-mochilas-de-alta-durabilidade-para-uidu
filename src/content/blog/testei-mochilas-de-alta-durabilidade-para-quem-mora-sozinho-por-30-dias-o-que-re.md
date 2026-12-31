@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/20559353/pexels-photo-20559353.jpeg
 tags:
   - "Mochilas duráveis para morar sozinho"
   - "como escolher a mochila certa"
+affiliateLink: "https://meli.la/1KKJCH1"
 ---
 
 Testando Mochilas para o Dia a Dia em Casa

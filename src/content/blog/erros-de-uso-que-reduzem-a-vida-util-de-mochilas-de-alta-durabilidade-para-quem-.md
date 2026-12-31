@@ -7,6 +7,7 @@ tags:
   - "mochilas duráveis"
   - "manutenção de equipamentos"
   - "dicas para quem mora sozinho"
+affiliateLink: "https://meli.la/1KKJCH1"
 ---
 
 Erros Comuns que Reduzem a Vida Útil das Mochilas de Alta Durabilidade e Como Escolher a Melhor para Você que Mora Sozinho
